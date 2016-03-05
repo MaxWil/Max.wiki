@@ -1,4 +1,4 @@
-Welcome to the Max wiki!
+Welcome to the Max wiki! # Header 1
 
 This is the introduction page where we can find out everything about Max.
 
