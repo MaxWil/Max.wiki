@@ -12,7 +12,7 @@ Naviagation
 Here is where all the education is.
 
 [[Hobbies]]
-![]()
+![](http://www.delaneydesigns.com/images/Doodles%20Pages/SportsHobbies.jpg)
 
 Here are well all the hobbies are
 
