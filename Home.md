@@ -8,10 +8,12 @@ Naviagation
 
 [[Education]]
 ![](http://corporate.languagelab.com/wp-content/uploads/2013/03/education.png)
+
 Here is where all the education is.
 
 [[Hobbies]]
-![](http://esl.culips.com/wp-content/uploads/2012/10/hobbies.jpg)
+![]()
+
 Here are well all the hobbies are
 
 [[Place of Birth]]
