@@ -2,6 +2,10 @@ Welcome to the Max wiki!
 
 This is the introduction page where we can find out everything about Max.
 
+Naviagation
+
+---
+
 [[Education]]
 Here is where all the education is.
 
