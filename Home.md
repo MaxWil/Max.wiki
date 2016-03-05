@@ -5,12 +5,11 @@ This is the introduction page where we can find out everything about Max.
 Naviagation
 
 ---
-
-|   |   |   |   |   |
-|---|---|---|---|---|
-|   |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |12345
+|   	|   	|   	|   	|   	|
+|---	|---	|---	|---	|---	|
+|   	|   	|   	|   	|   	|
+|   	|   	|   	|   	|   	|
+|   	|   	|   	|   	|   	|12345
 
 [[Education]]
 ![](http://corporate.languagelab.com/wp-content/uploads/2013/03/education.png)
