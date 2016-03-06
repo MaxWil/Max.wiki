@@ -1,6 +1,6 @@
-Welcome to the Max wiki! 
+Welcome to the Max Computer Wiki! 
 ---
-This is the introduction page where we can find out everything about Max.
+MaxComputer.
 ---
 
 Here' a link to the main website <https://maxwilson.com>
