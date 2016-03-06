@@ -1,3 +1,7 @@
-This is how to use Max.
+This is how to use our computers.
 
-You know you just have to persuade him with something nice. its not that hard.
+1. Turn on PC
+2. Install Software
+3. Enjoy PC
+
+Simple.
