@@ -15,3 +15,5 @@ Naviagation
 | Hardware Information | Software Information  |  How to get it running | Guide User |
 
 https://github.com/MaxWil/Max.git
+
+<https://gitter.im/maxwil>
