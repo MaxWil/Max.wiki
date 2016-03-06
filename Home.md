@@ -1,12 +1,15 @@
 Welcome to the Max wiki! 
-
+---
 This is the introduction page where we can find out everything about Max.
+---
+
+Here' a link to the main website <https://maxwilson.com>
 
 Naviagation
 ---
 
-| [[Education]] | [[Hobbies]] 	| [[Place of Birth]] 	| [[Skills]] 	|
-|-----------	|---------	|----------------	|--------	|
-|<img src="http://corporate.languagelab.com/wp-content/uploads/2013/03/education.png" width="100" height="100" /> |<img src="http://www.delaneydesigns.com/images/Doodles%20Pages/SportsHobbies.jpg" width="100" height="100" /> | <img src="https://upload.wikimedia.org/wikipedia/commons/2/2e/Gloucester_and_its_cathedral_-_geograph.org.uk_-_1454853.jpg" width= "100" height="100" />|<img src="http://www.billionairebelief.com/wp-content/uploads/2012/11/online-business-skills-billionaire-belief.jpg" width="100" height="100" />|
-| Education is king | Hobbies are fun  |  Gloucester has a nice cathedral | The skills pay the bills |
+| [[Hardware]] | [[Software]] | [[Setup]] 	| [[User Guide]] 	|
+|-----------	|---------	|---------	|--------	|
+|<img src="http://img.tomshardware.com/de/2005/06/10/home_theater_pcs_schicke_gehaeuse_im_hifi_design/hardware_2.jpg" width="100" height="100" /> |<img src="http://img.americanas.com.br/catalog/skins/2012/materia-carousel/informatica/Software.jpg" width="100" height="100" /> |<img src="http://ogestor.eti.br/wp-content/uploads/2011/06/advanced-setup.jpg" width= "100" height="100" />|<img src="http://www.westsussexcpd.co.uk/_images/14106/user_guide.JPG" width="100" height="100" />|
+| Hardware Information | Software Information  |  How to get it running | Guide User |
 
