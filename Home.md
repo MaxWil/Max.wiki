@@ -16,4 +16,3 @@ Naviagation
 
 https://github.com/MaxWil/Max.git
 
-<https://gitter.im/maxwil/max>
