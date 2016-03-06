@@ -1,6 +1,7 @@
-Welcome to the Max Computer Wiki! 
----
-MaxComputer.
+Welcome to the MaxComputer Wiki! 
+
+MaxComputer is your number one place for all your computer needs. 
+
 ---
 
 Here' a link to the main website <https://maxwilson.com>
