@@ -21,11 +21,11 @@ Table of Contents
 
 3. [[Keyboard Settings]] - Where to find everything related to the keyboard
 
-    i. [Keyboard Installation] ()
+    i. [Keyboard Installation] (https://github.com/MaxWil/Max/wiki/Keyboard-Settings#keyboard-installation)
 
-    ii.[Keyboard Language] ()
+    ii.[Keyboard Language] (https://github.com/MaxWil/Max/wiki/Keyboard-Settings#keyboard-langauge)
 
-    iii.[Hot Keys] ()
+    iii.[Hot Keys] (https://github.com/MaxWil/Max/wiki/Keyboard-Settings#hot-keys)
 
 4. [[Mouse Settings]] - Where to find everything related to the mouse
 
