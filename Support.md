@@ -10,10 +10,10 @@ Gitter: <https://gitter.im/maxwil/max>
 
 
 
-Twitter:
+Twitter: <www.twitter.com/maxcomputers>
 
  
-Facebook:
+Facebook: <www.facebook.com/maxcomputers>
 
 
 Google groups:
