@@ -1,7 +1,8 @@
-This is how to use our computers.
+Table of Contents
+-------------------
 
-1. Turn on PC
-2. Install Software
-3. Enjoy PC
-
-Simple.
+1. [[Basic Setup]] How to get started on the use of your computer
+ i. 
+2.
+3.
+4.
