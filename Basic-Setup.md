@@ -2,31 +2,30 @@ Basic Setup
 --------
 This is basic setup blah blah blah
 
-What the fuck
+
+You can find all your information regarding basic setup on this page right here.
 
 
-I dont know what I am talking about
-
-or how fast I can type
+This is very fun, to make a page and learn coding etc.
 
 
-That is a mystery to everyone. even if i can type somewhat qucikly i still make lots of mistakes because i overthink what my hands are doing.
-
-6
-6
-6
-
-
-
-6
-
-
-
-6
+I'm just trying to fill this space so I can test the # links.
 
 
 
 Turning on
 -------
 
+
+
+Firmware Installation
+--------
+
+
+Software Installation
+-------
+
+
+Personal Customisation
+---------------
 
