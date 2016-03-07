@@ -13,11 +13,11 @@ Table of Contents
 
 2. [[Internet Settings]] - Where to find your basic internet settings.
 
-    i. [Browser Download] ()
+    i. [Browser Download] (https://github.com/MaxWil/Max/wiki/Internet-Settings#browser-dowload)
 
-    ii. [Browser Settings] ()
+    ii. [Browser Settings] (https://github.com/MaxWil/Max/wiki/Internet-Settings#browser-settings)
 
-    iii. [Proxy Settings] ()
+    iii. [Proxy Settings] (https://github.com/MaxWil/Max/wiki/Internet-Settings#proxy-settings)
 
 3. [[Keyboard Settings]] - Where to find everything related to the keyboard
 
