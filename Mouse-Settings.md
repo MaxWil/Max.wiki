@@ -25,6 +25,14 @@ Round
 
 Gold
 
+Drag Type
+----------------
+
+Fast
+
+Slow
+
+Average
 
 
 
