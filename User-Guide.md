@@ -29,8 +29,10 @@ Table of Contents
 
 4. [[Mouse Settings]] - Where to find everything related to the mouse
 
-    i.[Mouse Scroll Speed] ()
+    i.[Mouse Scroll Speed] (https://github.com/MaxWil/Max/wiki/Mouse-Settings#mouse-scroll-speed)
 
-    ii.[Pointer Type] ()
+    ii.[Pointer Type] (https://github.com/MaxWil/Max/wiki/Mouse-Settings#pointer-type)
  
-    iii.[Drag Type] ()
+    iii.[Drag Type] (https://github.com/MaxWil/Max/wiki/Mouse-Settings#drag-type)
+
+
